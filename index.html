@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Risk Model Training</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="landing">
+
+  <!-- ── NAVIGATION ───────────────────────────────────────────── -->
+  <header class="nav">
+    <div class="nav__inner">
+      <span class="nav__logo">Risk Model Training</span>
+      <a href="course.html" class="btn btn--sm">Continue learning</a>
+    </div>
+  </header>
+
+  <!-- ── HERO ─────────────────────────────────────────────────── -->
+  <section class="hero">
+    <div class="hero__inner">
+      <div class="hero__label">Professional Development</div>
+      <h1 class="hero__title">
+        Market Risk Modelling<br />
+        <span class="hero__title--accent">Foundations</span>
+      </h1>
+      <p class="hero__subtitle">
+        A structured, self-paced course covering the quantitative building blocks
+        of market risk models — from time value of money through to VaR
+        and stress testing.
+      </p>
+      <div class="hero__actions">
+        <a href="course.html" class="btn btn--primary btn--lg">Start learning</a>
+        <a href="#overview" class="btn btn--ghost btn--lg">View modules</a>
+      </div>
+    </div>
+    <div class="hero__graphic" aria-hidden="true">
+      <svg viewBox="0 0 420 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <!-- yield curve -->
+        <path d="M30 230 Q80 180 130 160 Q200 135 280 120 Q340 112 390 108"
+              stroke="#2563eb" stroke-width="3" fill="none" stroke-linecap="round"/>
+        <!-- stressed curve -->
+        <path d="M30 200 Q80 155 130 138 Q200 115 280 102 Q340 95 390 92"
+              stroke="#60a5fa" stroke-width="2" stroke-dasharray="6 4" fill="none" stroke-linecap="round"/>
+        <!-- VaR distribution curve -->
+        <path d="M30 260 Q60 260 90 250 Q120 230 150 190 Q170 160 190 150
+                 Q210 160 230 190 Q260 230 290 250 Q320 260 390 260"
+              stroke="#93c5fd" stroke-width="2" fill="none"/>
+        <!-- axis lines -->
+        <line x1="30" y1="260" x2="390" y2="260" stroke="#2d4a7a" stroke-width="1"/>
+        <line x1="30" y1="50"  x2="30"  y2="260" stroke="#2d4a7a" stroke-width="1"/>
+        <!-- labels -->
+        <text x="36" y="45"  font-size="11" fill="#60a5fa" font-family="system-ui">Yield curve</text>
+        <text x="36" y="60"  font-size="11" fill="#93c5fd" font-family="system-ui">Stressed scenario</text>
+      </svg>
+    </div>
+  </section>
+
+  <!-- ── STATS ROW ─────────────────────────────────────────────── -->
+  <section class="stats">
+    <div class="stats__inner">
+      <div class="stat">
+        <span class="stat__number">10</span>
+        <span class="stat__label">Modules</span>
+      </div>
+      <div class="stat__divider"></div>
+      <div class="stat">
+        <span class="stat__number">~3 hrs</span>
+        <span class="stat__label">Study time</span>
+      </div>
+      <div class="stat__divider"></div>
+      <div class="stat">
+        <span class="stat__number">40</span>
+        <span class="stat__label">Practice questions</span>
+      </div>
+      <div class="stat__divider"></div>
+      <div class="stat">
+        <span class="stat__number">Certificate</span>
+        <span class="stat__label">On completion</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── COURSE OVERVIEW ───────────────────────────────────────── -->
+  <section class="overview" id="overview">
+    <div class="overview__inner">
+      <div class="overview__header">
+        <h2>Course modules</h2>
+        <p>Ten self-contained modules, each ending with a short quiz. Complete all ten to unlock the final assessment.</p>
+      </div>
+
+      <div class="module-grid">
+
+        <div class="module-card">
+          <div class="module-card__number">01</div>
+          <div class="module-card__body">
+            <h3>Time Value of Money</h3>
+            <p>Discounting, compounding conventions, present value, and the discount factor — the foundation everything else builds on.</p>
+          </div>
+        </div>
+
+        <div class="module-card">
+          <div class="module-card__number">02</div>
+          <div class="module-card__body">
+            <h3>Bonds and Equities</h3>
+            <p>Fixed income cashflow structure, clean and dirty price, yield to maturity, and how equity risk differs from bond risk.</p>
+          </div>
+        </div>
+
+        <div class="module-card">
+          <div class="module-card__number">03</div>
+          <div class="module-card__body">
+            <h3>Duration and Convexity</h3>
+            <p>Modified and Macaulay duration as price sensitivity measures, convexity as a second-order correction, with interactive price/yield charts.</p>
+          </div>
+        </div>
+
+        <div class="module-card">
+          <div class="module-card__number">04</div>
+          <div class="module-card__body">
+            <h3>Pricing Models</h3>
+            <p>What a pricing model is, how it sits at the heart of a risk engine, and the chain from market data to risk number.</p>
+          </div>
+        </div>
+
+        <div class="module-card">
+          <div class="module-card__number">05</div>
+          <div class="module-card__body">
+            <h3>Measuring Market Risk</h3>
+            <p>Overview of the risk measurement landscape: sensitivities, scenario analysis, and statistical measures — how they fit together.</p>
+          </div>
+        </div>
+
+        <div class="module-card">
+          <div class="module-card__number">06</div>
+          <div class="module-card__body">
+            <h3>Linear Factor Models</h3>
+            <p>Factor exposures, covariance matrices, and portfolio variance — with an interactive correlation explorer.</p>
+          </div>
+        </div>
+
+        <div class="module-card">
+          <div class="module-card__number">07</div>
+          <div class="module-card__body">
+            <h3>Key Rate Durations</h3>
+            <p>Decomposing parallel duration into per-tenor sensitivities, DV01 by tenor, and how KRDs capture curve shape risk.</p>
+          </div>
+        </div>
+
+        <div class="module-card">
+          <div class="module-card__number">08</div>
+          <div class="module-card__body">
+            <h3>Value at Risk</h3>
+            <p>Parametric, historical simulation, and Monte Carlo VaR — assumptions, strengths, and limitations of each approach.</p>
+          </div>
+        </div>
+
+        <div class="module-card">
+          <div class="module-card__number">09</div>
+          <div class="module-card__body">
+            <h3>Full VaR Calculation</h3>
+            <p>End-to-end worked example: position inputs, KRD grids, covariance, risk contributions, and diversification benefit.</p>
+          </div>
+        </div>
+
+        <div class="module-card">
+          <div class="module-card__number">10</div>
+          <div class="module-card__body">
+            <h3>Stress Testing</h3>
+            <p>Historical and hypothetical scenarios, P&L decomposition by risk factor, and regulatory stress testing frameworks.</p>
+          </div>
+        </div>
+
+      </div><!-- /module-grid -->
+
+      <div class="overview__cta">
+        <a href="course.html" class="btn btn--primary btn--lg">Start with Module 1</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── ASSESSMENT CALLOUT ────────────────────────────────────── -->
+  <section class="callout">
+    <div class="callout__inner">
+      <div class="callout__text">
+        <h2>Final assessment</h2>
+        <p>
+          After completing all ten modules, attempt the 15-question timed assessment.
+          Score 73% or above to earn your completion certificate.
+          The assessment provides module-level feedback so you know exactly where to revisit if you don't pass first time.
+        </p>
+      </div>
+      <div class="callout__meta">
+        <div class="callout__stat">
+          <span class="callout__stat-num">15</span>
+          <span class="callout__stat-lbl">Questions</span>
+        </div>
+        <div class="callout__stat">
+          <span class="callout__stat-num">30 min</span>
+          <span class="callout__stat-lbl">Time limit</span>
+        </div>
+        <div class="callout__stat">
+          <span class="callout__stat-num">73%</span>
+          <span class="callout__stat-lbl">Pass mark</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ────────────────────────────────────────────────── -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <span>Risk Model Training &mdash; Internal Professional Development</span>
+    </div>
+  </footer>
+
+</body>
+</html>

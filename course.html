@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Risk Model Training — Course</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+</head>
+<body class="course">
+
+  <!-- Sidebar overlay (mobile) -->
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <!-- ── SIDEBAR ──────────────────────────────────────────────── -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar__header">
+      <a href="index.html" class="sidebar__logo">Risk Model Training</a>
+      <div class="sidebar__progress-bar">
+        <div class="sidebar__progress-fill" id="progressFill" style="width:0%"></div>
+      </div>
+      <div class="sidebar__progress-label" id="progressLabel">0 of 10 complete</div>
+    </div>
+
+    <nav class="sidebar__nav" id="sidebarNav">
+      <!-- populated by app.js -->
+    </nav>
+
+    <!-- Demo mode toggle -->
+    <div class="demo-mode-toggle">
+      <label style="display:flex;align-items:center;gap:10px;cursor:pointer;font-size:13px;color:rgba(255,255,255,0.7);">
+        <div class="toggle-track" id="demo-toggle-track">
+          <input type="checkbox" id="demo-mode-checkbox">
+          <span id="demo-thumb"></span>
+        </div>
+        Demo mode
+      </label>
+      <div style="font-size:11px;color:rgba(255,255,255,0.4);margin-top:4px;">Skip quizzes to browse freely</div>
+    </div>
+  </aside>
+
+  <!-- ── MAIN ─────────────────────────────────────────────────── -->
+  <div class="main" id="main">
+    <div class="topbar">
+      <button class="topbar__hamburger" id="hamburger" aria-label="Toggle menu">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+          <path d="M3 5h14M3 10h14M3 15h14" stroke="#475569" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+      </button>
+      <div class="topbar__breadcrumb" id="breadcrumb">
+        <strong>Select a module to begin</strong>
+      </div>
+    </div>
+
+    <div class="content-area" id="contentArea">
+      <!-- module content injected here by app.js -->
+      <div style="padding:3rem 0; color:#94a3b8; text-align:center;">
+        <p style="font-size:1.5rem; margin-bottom:.5rem;">👈</p>
+        <p>Choose a module from the sidebar to get started.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- data files must load before app/quiz/charts -->
+  <script src="data/content.js"></script>
+  <script src="data/module-quizzes.js"></script>
+  <script src="data/evaluation-questions.js"></script>
+  <script src="data/charts-spec.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/quiz.js"></script>
+  <script src="js/charts.js"></script>
+</body>
+</html>

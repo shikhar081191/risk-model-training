@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Final Assessment — Risk Model Training</title>
+  <link rel="stylesheet" href="../css/styles.css" />
+  <style>
+    body { background: var(--grey-50); min-height: 100vh; }
+
+    .eval-page-header {
+      background: var(--navy);
+      padding: 1rem 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    .eval-page-header__left { display: flex; flex-direction: column; gap: .1rem; }
+    .eval-page-header__label {
+      font-size: .72rem;
+      text-transform: uppercase;
+      letter-spacing: .1em;
+      color: rgba(255,255,255,.45);
+    }
+    .eval-page-header__title { font-weight: 600; color: var(--white); font-size: .95rem; }
+    .eval-page-header__right { display: flex; flex-direction: column; align-items: flex-end; gap: .1rem; }
+    .eval-timer-label { font-size: .68rem; text-transform: uppercase; letter-spacing: .08em; color: rgba(255,255,255,.45); }
+
+    .dots-bar {
+      background: var(--white);
+      border-bottom: 1px solid var(--grey-200);
+      padding: 1rem 2rem;
+      position: sticky;
+      top: 61px;
+      z-index: 40;
+    }
+    .dots-bar__label {
+      font-size: .72rem;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      color: var(--text-muted);
+      margin-bottom: .6rem;
+    }
+
+    .eval-main { max-width: 720px; margin: 0 auto; padding: 2rem; }
+
+    .eval-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: .75rem;
+      margin-top: 1.5rem;
+    }
+    .eval-nav__btns { display: flex; gap: .6rem; }
+
+    @media (max-width: 600px) {
+      .eval-page-header { padding: .85rem 1rem; }
+      .dots-bar { padding: .85rem 1rem; top: 55px; }
+      .eval-main { padding: 1.25rem 1rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ── HEADER ───────────────────────────────────────────────── -->
+  <header class="eval-page-header">
+    <div class="eval-page-header__left">
+      <span class="eval-page-header__label">Risk Model Training</span>
+      <span class="eval-page-header__title">Final Assessment</span>
+    </div>
+    <div class="eval-page-header__right">
+      <span class="eval-timer-label">Time remaining</span>
+      <span class="eval-timer" id="evalTimer">30:00</span>
+    </div>
+  </header>
+
+  <!-- ── DOT NAVIGATION ───────────────────────────────────────── -->
+  <div class="dots-bar">
+    <div class="dots-bar__label">Progress</div>
+    <div class="eval-dots" id="evalDots"></div>
+  </div>
+
+  <!-- ── MAIN CONTENT ─────────────────────────────────────────── -->
+  <div class="eval-main" id="evalMain">
+
+    <!-- question area — replaced by results on submit -->
+    <div id="evalContent">
+      <div id="questionArea"></div>
+
+      <div class="eval-nav" id="evalNav">
+        <div class="eval-nav__btns">
+          <button class="btn btn--outline" id="prevBtn">&larr; Previous</button>
+          <button class="btn btn--outline" id="nextBtn">Next &rarr;</button>
+        </div>
+        <button class="btn btn--primary" id="submitBtn">Submit assessment (0/15 answered)</button>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="../data/evaluation-questions.js"></script>
+  <script src="../js/evaluation.js"></script>
+</body>
+</html>

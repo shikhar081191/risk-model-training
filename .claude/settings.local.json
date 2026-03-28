@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(wc -l /c/Users/DELL/claude_projects/risk-model-training/js/*.js /c/Users/DELL/claude_projects/risk-model-training/evaluation/evaluation.html)",
+      "Bash(/c/Users/DELL/claude_projects/risk-model-training/modules/module3.html:*)",
+      "Bash(__NEW_LINE_7c4070af394a5364__ cat:*)",
+      "Bash(/c/Users/DELL/claude_projects/risk-model-training/modules/module4.html:*)",
+      "Bash(/c/Users/DELL/claude_projects/risk-model-training/modules/module5.html:*)",
+      "Bash(/c/Users/DELL/claude_projects/risk-model-training/modules/module6.html:*)",
+      "Bash(node --check /c/Users/DELL/claude_projects/risk-model-training/js/app.js)",
+      "Bash(node --check /c/Users/DELL/claude_projects/risk-model-training/js/quiz.js)",
+      "Bash(node --check /c/Users/DELL/claude_projects/risk-model-training/js/charts.js)"
+    ]
+  }
+}
